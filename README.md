@@ -1,12 +1,21 @@
-# React + Vite
+# A Simple Portfolio using Tailwind CSS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive personal portfolio website built using **React** and **Tailwind CSS**.  
+This project serves as an interactive resume, showcasing personal details, education, skills, and projects in a clean, modern layout.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+- **Responsive Design** — Optimized for desktop and mobile screens.
+- **Clean Layout** — Split view with personal info on the left and project details on the right.
+- **Modern Styling** — Tailwind CSS for fast and efficient styling.
+- **Project Showcase** — Includes descriptions of major projects.
+- **Contact Information** — Quick access to personal details and address.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Tech Stack
+- **Frontend:** React.js
+- **Styling:** Tailwind CSS
+
+
